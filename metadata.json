@@ -1,0 +1,6 @@
+{
+  "name": "ChutiyOS — C++ Lightweight Mobile OS Simulator",
+  "description": "Interactive simulation and C++20/LVGL architecture workbench for ChutiyOS, a non-Android lightweight mobile OS engineered for 1 GB RAM, 4 GB storage, and a 1.1 GHz processor.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
